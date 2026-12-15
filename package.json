@@ -1,0 +1,14 @@
+{
+  "name": "omnimodels",
+  "version": "1.0.0",
+  "description": "OmniModels — Public API key portal, AI image studio, chat tester & live credits monitor for 9router",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}
