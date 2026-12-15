@@ -16,5 +16,5 @@ Public self-service portal for **9router**:
    - `PORT=3000`
    - Optional: `PORTAL_INVITE_CODE` (require an invite code), `KEY_COOLDOWN_SEC=60`, `KEY_MAX_PER_HOUR=3`
 4. Keep **OmniModels** on `Anyone with the link` — it only hands out keys via `/api/get-key` and never exposes your admin password.
-5. Optional: `OMNIMODELS_WORKING_FILE=./working-models.json` — restrict the model picker to the verified-working set (47 models across 17 providers as of the last check).
+5. **Verified-working filter (on by default):** if `working-models.json` sits next to `server.js`, the model picker only shows those verified-live models (47 models / 17 providers as of the last sweep). Override the path with `OMNIMODELS_WORKING_FILE=./working-models.json`; delete the file to show the full 9router catalog.
 

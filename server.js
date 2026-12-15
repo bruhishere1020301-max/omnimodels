@@ -121,11 +121,14 @@ async function mintKey(label) {
 }
 
 let modelCache = { at: 0, models: [] };
-const WORKING_FILE = process.env.OMNIMODELS_WORKING_FILE || '';
+const WORKING_FILE = process.env.OMNIMODELS_WORKING_FILE || path.join(__dirname, 'working-models.json');
 let workingSet = null;
-if (WORKING_FILE && fs.existsSync(WORKING_FILE)) {
-  try { workingSet = new Set((JSON.parse(fs.readFileSync(WORKING_FILE, 'utf8')).liveModels || [])); } catch { }
+if (fs.existsSync(WORKING_FILE)) {
+  try { workingSet = new Set((JSON.parse(fs.readFileSync(WORKING_FILE, 'utf8')).liveModels || [])); } catch { workingSet = null; }
 }
+if (workingSet && workingSet.size) console.log('verified-working filter:', workingSet.size, 'models from', WORKING_FILE);
+else { workingSet = null; console.log('no working-models.json — showing the full 9router catalog'); }
+
 async function getModels(apiKey) {
   if (Date.now() - modelCache.at < 120_000 && modelCache.models.length) return modelCache.models;
   const headers = {};
@@ -133,12 +136,13 @@ async function getModels(apiKey) {
   const r = await fetch(`${ROUTER_URL}/v1/models`, { headers, signal: AbortSignal.timeout(30000) });
   if (!r.ok) throw new Error(`9router /v1/models returned ${r.status}`);
   const j = await r.json();
+  const all = (j.data || []).map((m) => (typeof m === 'string' ? m : m.id)).filter(Boolean);
+  const ids = workingSet ? all.filter((id) => workingSet.has(id)) : all;
+  // if the filter matched nothing (catalog changed), fall back to the full list so the picker isn't empty
+  const use = ids.length ? ids : all;
   const seen = new Set();
   const models = [];
-  for (const m of (j.data || [])) {
-    const id = typeof m === 'string' ? m : m.id;
-    if (!id) continue;
-    if (workingSet && workingSet.size && !workingSet.has(id)) continue; // verified-working only
+  for (const id of use) {
     const isImage = /image|flux|banana|imagen|sdxl|dall-e|midjourney/i.test(id);
     const isMedia = /video|tts|whisper|audio|music|embed|rerank|judge/i.test(id);
     const name = prettyName(id);
