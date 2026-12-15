@@ -1,0 +1,168 @@
+{
+ "generatedAt": "2026-12-15T17:28:05.384Z",
+ "providers": {
+  "SANDBASE": {
+   "live": [
+    "SANDBASE/moonshotai/kimi-k3.1-pro"
+   ],
+   "dead": []
+  },
+  "agnes": {
+   "live": [
+    "agnes/agnes-2.5-flash"
+   ],
+   "dead": []
+  },
+  "bzl": {
+   "live": [
+    "bzl/auto:free"
+   ],
+   "dead": []
+  },
+  "cbai": {
+   "live": [
+    "cbai/glm-5.2"
+   ],
+   "dead": []
+  },
+  "deepseek-web": {
+   "live": [
+    "deepseek-web/deepseek-v4-pro"
+   ],
+   "dead": []
+  },
+  "gcli": {
+   "live": [
+    "gcli/grok-4.7"
+   ],
+   "dead": []
+  },
+  "malibu": {
+   "live": [
+    "malibu/glm-5.3-flash-uncensored"
+   ],
+   "dead": []
+  },
+  "oc": {
+   "live": [
+    "oc/mimo-v2.6-flash-free",
+    "oc/big-pickle",
+    "oc/deepseek-v4.1-flash-free"
+   ],
+   "dead": []
+  },
+  "tokenharbor": {
+   "live": [
+    "tokenharbor/deepseek-v4.1-flash:free"
+   ],
+   "dead": []
+  },
+  "cf": {
+   "live": [
+    "cf/@cf/qwen/qwen3.8-27b",
+    "cf/@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "cf/@cf/openai/gpt-oss-20b"
+   ],
+   "dead": []
+  },
+  "gh": {
+   "live": [
+    "gh/gpt-4o-2024-08-06",
+    "gh/gpt-4o",
+    "gh/copilot-search-a",
+    "gh/copilot-search-b"
+   ],
+   "dead": []
+  },
+  "cx": {
+   "live": [
+    "cx/gpt-6-luna[1m]",
+    "cx/codex-auto-review"
+   ],
+   "dead": []
+  },
+  "kr": {
+   "live": [
+    "kr/qwen3-coder-next"
+   ],
+   "dead": []
+  },
+  "gemini": {
+   "live": [
+    "gemini/gemini-3.5-flash-lite",
+    "gemini/gemma-4-31b-it",
+    "gemini/gemini-3.1-flash-lite-preview"
+   ],
+   "dead": []
+  },
+  "openrouter": {
+   "live": [
+    "openrouter/recursive/flint-v1.1:free"
+   ],
+   "dead": []
+  },
+  "groq": {
+   "live": [
+    "groq/qwen/qwen3.8-27b",
+    "groq/openai/gpt-oss-120b"
+   ],
+   "dead": []
+  },
+  "mistral": {
+   "live": [
+    "mistral/codestral-latest"
+   ],
+   "dead": []
+  }
+ },
+ "liveModels": [
+  "SANDBASE/moonshotai/kimi-k3.1-pro",
+  "agnes/agnes-2.5-flash",
+  "bzl/auto:free",
+  "cbai/glm-5.2",
+  "deepseek-web/deepseek-v4-pro",
+  "gcli/grok-4.7",
+  "malibu/glm-5.3-flash-uncensored",
+  "oc/mimo-v2.6-flash-free",
+  "tokenharbor/deepseek-v4.1-flash:free",
+  "cf/@cf/qwen/qwen3.8-27b",
+  "cf/@cf/mistralai/mistral-small-3.1-24b-instruct",
+  "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "cf/@cf/openai/gpt-oss-20b",
+  "gh/gpt-4o-2024-08-06",
+  "gh/gpt-4o",
+  "gh/copilot-search-a",
+  "gh/copilot-search-b",
+  "cx/gpt-6-luna[1m]",
+  "cx/codex-auto-review",
+  "kr/qwen3-coder-next",
+  "gemini/gemini-3.5-flash-lite",
+  "gemini/gemma-4-31b-it",
+  "gemini/gemini-3.1-flash-lite-preview",
+  "oc/big-pickle",
+  "oc/deepseek-v4.1-flash-free",
+  "openrouter/recursive/flint-v1.1:free",
+  "groq/qwen/qwen3.8-27b",
+  "groq/openai/gpt-oss-120b",
+  "mistral/codestral-latest",
+  "openrouter/nvidia/nemotron-3.5-lightning:free",
+  "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "openrouter/google/gemma-4-26b-a4b-it:free",
+  "openrouter/openrouter/free",
+  "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "openrouter/~recursive/flint-latest:free",
+  "openrouter/liquid/lfm-3-1.7b:free",
+  "tokenharbor/mimo-v2.6-flash:free",
+  "orcarouter/tencent/hy4-preview-free",
+  "forty/deepseek/deepseek-v4.1-flash-1017:free",
+  "SANDBASE/deepseek/deepseek-v4.1-flash:free",
+  "oc/iceman-free",
+  "oc/nemotron-3.5-super-vl-free",
+  "oc/nemotron-3.5-lightning-free",
+  "oc/hy4-flash-free",
+  "oc/subq-savant-1.4-free",
+  "oc/flint-v1.1-free"
+ ]
+}

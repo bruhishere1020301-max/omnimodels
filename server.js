@@ -121,6 +121,11 @@ async function mintKey(label) {
 }
 
 let modelCache = { at: 0, models: [] };
+const WORKING_FILE = process.env.OMNIMODELS_WORKING_FILE || '';
+let workingSet = null;
+if (WORKING_FILE && fs.existsSync(WORKING_FILE)) {
+  try { workingSet = new Set((JSON.parse(fs.readFileSync(WORKING_FILE, 'utf8')).liveModels || [])); } catch { }
+}
 async function getModels(apiKey) {
   if (Date.now() - modelCache.at < 120_000 && modelCache.models.length) return modelCache.models;
   const headers = {};
@@ -133,6 +138,7 @@ async function getModels(apiKey) {
   for (const m of (j.data || [])) {
     const id = typeof m === 'string' ? m : m.id;
     if (!id) continue;
+    if (workingSet && workingSet.size && !workingSet.has(id)) continue; // verified-working only
     const isImage = /image|flux|banana|imagen|sdxl|dall-e|midjourney/i.test(id);
     const isMedia = /video|tts|whisper|audio|music|embed|rerank|judge/i.test(id);
     const name = prettyName(id);
