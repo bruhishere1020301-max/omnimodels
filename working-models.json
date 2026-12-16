@@ -1,17 +1,13 @@
 {
- "generatedAt": "2026-12-15T17:28:05.384Z",
+ "generatedAt": "2026-12-16T10:03:25.311Z",
  "providers": {
-  "SANDBASE": {
+  "Numes": {
    "live": [
-    "SANDBASE/moonshotai/kimi-k3.1-pro"
+    "Numes/deepseek/deepseek-v4.1-flash:free"
    ],
-   "dead": []
-  },
-  "agnes": {
-   "live": [
-    "agnes/agnes-2.5-flash"
-   ],
-   "dead": []
+   "dead": [
+    "Numes/amazon/ergo-1.0:free"
+   ]
   },
   "bzl": {
    "live": [
@@ -19,15 +15,332 @@
    ],
    "dead": []
   },
-  "cbai": {
+  "oc": {
    "live": [
-    "cbai/glm-5.2"
+    "oc/big-pickle",
+    "oc/deepseek-v4.1-flash-free",
+    "oc/flint-v1.1-free",
+    "oc/hy4-flash-free",
+    "oc/iceman-free",
+    "oc/mimo-v2.6-flash-free",
+    "oc/nemotron-3.5-lightning-free",
+    "oc/nemotron-3.5-super-vl-free",
+    "oc/subq-savant-1.4-free"
+   ],
+   "dead": [
+    "oc/beam-free",
+    "oc/cat-jam-free",
+    "oc/exo-free",
+    "oc/fledge-alpha-free",
+    "oc/flint-40b-free",
+    "oc/glm-5.3-flash-free",
+    "oc/jev-1.13-free",
+    "oc/ling-3.0-flash-fin-free",
+    "oc/ling-3.1-flash-free",
+    "oc/longcat-2.5-preview-free",
+    "oc/mimo-v2.5-free",
+    "oc/minimax-m3.1-flash-free",
+    "oc/muse-ember-1.1-free",
+    "oc/nemotron-3-ultra-free",
+    "oc/space-bunny-free",
+    "oc/step-5-preview-free"
+   ]
+  },
+  "openai-compatible-chat-8945492c-45d8-4f37-9e8a-504cdb4e7bec": {
+   "live": [
+    "openai-compatible-chat-8945492c-45d8-4f37-9e8a-504cdb4e7bec/deepseek/deepseek-v4.1-flash:free"
+   ],
+   "dead": [
+    "openai-compatible-chat-8945492c-45d8-4f37-9e8a-504cdb4e7bec/amazon/ergo-1.0:free"
+   ]
+  },
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a": {
+   "live": [
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/meta/muse-ember-1.1:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen-plus-2025-07-28:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3-coder-plus:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3-max:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3-omni-flash:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3-vl-plus:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.5-397b-a17b:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.5-flash:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.5-omni-flash:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.5-omni-plus:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.5-plus:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.6-27b:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.6-35b-a3b:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.6-max-preview:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.6-plus:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.7-flash:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.7-max:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.7-plus:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.8-max-preview:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.8-max:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.8-omni-flash:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/recursive/flint-v1.1:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/reflection/beam-contributor:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/stealth/glyph-cluster:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/stealth/iceman:free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/subquadratic/subq-savant-1.4:free"
+   ],
+   "dead": [
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/deepseek/deepseek-v4.1-flash-free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/minimax/minimax-m3.1-flash-free",
+    "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/z-ai/glm-5.3-flash-free"
+   ]
+  },
+  "openai-compatible-chat-f63edc80-030c-4558-9dff-105de0d707db": {
+   "live": [
+    "openai-compatible-chat-f63edc80-030c-4558-9dff-105de0d707db/deepseek/deepseek-v4.1-flash:free"
    ],
    "dead": []
   },
-  "deepseek-web": {
+  "openrouter": {
    "live": [
-    "deepseek-web/deepseek-v4-pro"
+    "openrouter/liquid/lfm-3-1.7b:free",
+    "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+    "openrouter/nvidia/nemotron-3.5-lightning:free",
+    "openrouter/nvidia/nemotron-3.5-super-vl:free",
+    "openrouter/openrouter/free",
+    "openrouter/recursive/flint-v1.1:free",
+    "openrouter/~recursive/flint-latest:free"
+   ],
+   "dead": [
+    "openrouter/apodex/apodex-1.1-mini:free",
+    "openrouter/baidu/ernie-5.5-flash-preview:free",
+    "openrouter/cohere/north-mini-code:free",
+    "openrouter/dots-studio/dots-3-note-preview:free",
+    "openrouter/google/gemma-4-26b-a4b-it:free",
+    "openrouter/google/gemma-4-31b-it:free",
+    "openrouter/inception/mercury-decide:free",
+    "openrouter/inclusionai/ling-3.0-flash-fin:free",
+    "openrouter/inclusionai/ling-3.0-flash-sante:free",
+    "openrouter/liquid/lfm-2.5-2.6b:free",
+    "openrouter/nvidia/nemotron-3-super-120b-a12b:free",
+    "openrouter/nvidia/nemotron-3.5-content-safety:free",
+    "openrouter/particle-ai/particle-1:free",
+    "openrouter/poolside/laguna-s-2.1:free",
+    "openrouter/poolside/laguna-xs-2.1:free",
+    "openrouter/qwen/qwen3.8-27b:free",
+    "openrouter/scaledown/toolcall:free",
+    "openrouter/thinkingmachines/inkling-small:free",
+    "openrouter/thinkingmachines/inkling:free",
+    "openrouter/xingchen-agi/xing4.0-29b-a4b:free"
+   ]
+  },
+  "tokenharbor": {
+   "live": [
+    "tokenharbor/deepseek-v4.1-flash:free",
+    "tokenharbor/mimo-v2.6-flash:free"
+   ],
+   "dead": [
+    "tokenharbor/claude-haiku-5.5:free",
+    "tokenharbor/qwen3.8-flash:free"
+   ]
+  },
+  "tokenrouter": {
+   "live": [
+    "tokenrouter/deepseek/deepseek-v4.1-flash-1017-free",
+    "tokenrouter/deepseek/deepseek-v4.1-flash-1214-free",
+    "tokenrouter/z-ai/glm-5.3-flash-free"
+   ],
+   "dead": []
+  },
+  "kc": {
+   "live": [
+    "kc/kilo-auto/free",
+    "kc/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "kc/nvidia/nemotron-3-ultra-550b-a55b:free",
+    "kc/nvidia/nemotron-3.5-lightning:free",
+    "kc/openrouter/free"
+   ],
+   "dead": [
+    "kc/apodex/apodex-1.1-mini:free",
+    "kc/cohere/north-mini-code:free",
+    "kc/dots-studio/dots-3-note-preview:free",
+    "kc/inclusionai/ling-3.0-flash-fin:free",
+    "kc/inclusionai/ling-3.0-flash-sante:free",
+    "kc/inclusionai/ling-3.0-flash-vl:free",
+    "kc/nex-agi/nex-n2.5-mini:free",
+    "kc/nex-agi/nex-n2.5-pro:free",
+    "kc/nvidia/nemotron-3-super-120b-a12b:free",
+    "kc/poolside/laguna-s-2.1:free",
+    "kc/poolside/laguna-xs-2.1:free",
+    "kc/qwen/qwen3.8-27b:free",
+    "kc/thinkingmachines/inkling-small:free"
+   ]
+  },
+  "kilo-gateway": {
+   "live": [
+    "kilo-gateway/kilo-auto/free"
+   ],
+   "dead": []
+  },
+  "SANDBASE": {
+   "live": [
+    "SANDBASE/deepseek/deepseek-v4.1-flash:free",
+    "SANDBASE/moonshotai/kimi-k3.1-pro"
+   ],
+   "dead": []
+  },
+  "kgw": {
+   "live": [
+    "kgw/kilo-auto/free",
+    "kgw/nvidia/nemotron-3-ultra-550b-a55b:free"
+   ],
+   "dead": [
+    "kgw/kwaipilot/kat-coder-pro-v2.5:free",
+    "kgw/nvidia/nemotron-3-super-120b-a12b:free"
+   ]
+  },
+  "orcarouter": {
+   "live": [
+    "orcarouter/deepseek/deepseek-v4-flash-free",
+    "orcarouter/deepseek/deepseek-v4.1-flash-free",
+    "orcarouter/tencent/hy3-free",
+    "orcarouter/z-ai/glm-5.3-flash-free"
+   ],
+   "dead": [
+    "orcarouter/free",
+    "orcarouter/tencent/hy4-preview-free"
+   ]
+  },
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9": {
+   "live": [
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/claude-haiku-5-5:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/claude-haiku-5-5:free[1m]",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/free-auto",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemini-3-flash:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemini-3.5-flash-lite:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemini-3.6-flash:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-12b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-26b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-31b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/glm-4.7-flash:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/glm-5.3-flash:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-5.4-mini:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-6-luna:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-6:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-oss-120b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-oss-20b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-oss-safeguard-20b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/granite-4.0-micro:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-homura-2b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-homura-9b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-nailong-2b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-nailong-9b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-translate-2b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-translate-35b-a3b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-translate-9b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s1-mini:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s1-pro:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s1:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s2-preview-35b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s2-preview-397b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s2:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/k2-horizon:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/l3-8b-stheno-v3.2:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/laguna-xs-2.1:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/mercury-3:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/mistral-small:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/mn-violet-lotus-12b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nemotron-3-ultra-550b-a55b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nemotron-3.5-lightning-30b-a3b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nemotron-3.5-super-vl:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nemotron-sea-lion-v4.8-120b-a12b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/plamo-3.0-prime:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/plamo-3.1-prime:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/qwen-sea-lion-v4.5-27b-it:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/qwen2.5-coder-32b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/riva-translate-4b-instruct-v2:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/sensenova-6.8-flash-lite:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/step-5-preview:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/swe-1-6-slow:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/typhoon-v2.5-30b-a3b-instruct:free"
+   ],
+   "dead": [
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/absolutereality:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/albedobase-xl-31:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/albedobase-xl-sdxl:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/allam-2-7b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/amponyxl:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/anything-v5:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/cyberrealistic-pony:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/deliberate:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/dreamshaper:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/flat-2d-animerge:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/fustercluck:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemini-3.1-flash-lite:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemini-embedding-001:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemini-embedding-2:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemini-flash-lite-latest:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-26b-a4b-it-chimerax:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-26b-a4b-it-darksoul:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-26b-a4b-it-luminous:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-26b-a4b-it-meromero:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-26b-a4b-it-moonlight:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/glm-4-flash:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/glm-4.1v-thinking-flash:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/glm-4.5-flash:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-5-mini:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/icbinp-i-cant-believe-its-not-photography:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/ising-calibration-1.5-31b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/jina-code-embeddings-0.5b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/jina-code-embeddings-1.5b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/jina-embeddings-v3:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/jina-embeddings-v4:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/jina-embeddings-v5-omni-nano:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/jina-embeddings-v5-omni-small:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/jina-embeddings-v5-text-nano:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/jina-embeddings-v5-text-small:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/juggernaut-xl:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/k-exaone-2.5:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/l3-70b-euryale-v2.1:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/mimo-v2.6-flash:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/mindshub-air:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/minimax-m3.1-flash:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nova-anime-xl:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nova-furry-pony:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/ntr-mix-il-noob-xl:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/prefect-pony:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/quiet-goodnight-xl:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/qwen3-embedding-8b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/qwen3.8-27b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/qwen3.8-flash-next:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/rev-animated:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/sea-lion-e5-embedding-600m:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/sea-lion-modernbert-embedding-300m:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/sea-lion-modernbert-embedding-600m:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/swamponyxl:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/syn-pro:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/tagflow-code-27b:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/text-embedding-3-large:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/text-embedding-3-small-databricks:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/text-embedding-3-small:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/tunix-pony:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/voyage-4-large:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/voyage-4-lite:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/voyage-4:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/voyage-code-2:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/voyage-code-4:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/voyage-finance-2:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/voyage-law-2:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/voyage-multilingual-2:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/wai-cute-pony:free",
+    "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/wai-nsfw-illustrious-sdxl:free"
+   ]
+  },
+  "agnes": {
+   "live": [
+    "agnes/agnes-2.5-flash"
+   ],
+   "dead": []
+  },
+  "cbai": {
+   "live": [
+    "cbai/glm-5.2"
    ],
    "dead": []
   },
@@ -43,42 +356,30 @@
    ],
    "dead": []
   },
-  "oc": {
-   "live": [
-    "oc/mimo-v2.6-flash-free",
-    "oc/big-pickle",
-    "oc/deepseek-v4.1-flash-free"
-   ],
-   "dead": []
-  },
-  "tokenharbor": {
-   "live": [
-    "tokenharbor/deepseek-v4.1-flash:free"
-   ],
-   "dead": []
-  },
   "cf": {
    "live": [
-    "cf/@cf/qwen/qwen3.8-27b",
-    "cf/@cf/mistralai/mistral-small-3.1-24b-instruct",
     "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "cf/@cf/openai/gpt-oss-20b"
+    "cf/@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "cf/@cf/openai/gpt-oss-20b",
+    "cf/@cf/qwen/qwen3.8-27b"
    ],
    "dead": []
   },
   "gh": {
    "live": [
-    "gh/gpt-4o-2024-08-06",
-    "gh/gpt-4o",
     "gh/copilot-search-a",
-    "gh/copilot-search-b"
+    "gh/copilot-search-b",
+    "gh/gpt-4o",
+    "gh/gpt-4o-2024-08-06"
    ],
-   "dead": []
+   "dead": [
+    "gh/gpt-5.6-luna-free-auto"
+   ]
   },
   "cx": {
    "live": [
-    "cx/gpt-6-luna[1m]",
-    "cx/codex-auto-review"
+    "cx/codex-auto-review",
+    "cx/gpt-6-luna[1m]"
    ],
    "dead": []
   },
@@ -90,22 +391,15 @@
   },
   "gemini": {
    "live": [
-    "gemini/gemini-3.5-flash-lite",
-    "gemini/gemma-4-31b-it",
-    "gemini/gemini-3.1-flash-lite-preview"
-   ],
-   "dead": []
-  },
-  "openrouter": {
-   "live": [
-    "openrouter/recursive/flint-v1.1:free"
+    "gemini/gemini-3.1-flash-lite-preview",
+    "gemini/gemini-3.5-flash-lite"
    ],
    "dead": []
   },
   "groq": {
    "live": [
-    "groq/qwen/qwen3.8-27b",
-    "groq/openai/gpt-oss-120b"
+    "groq/openai/gpt-oss-120b",
+    "groq/qwen/qwen3.8-27b"
    ],
    "dead": []
   },
@@ -114,55 +408,362 @@
     "mistral/codestral-latest"
    ],
    "dead": []
+  },
+  "100MILLONSEEK": {
+   "live": [],
+   "dead": [
+    "100MILLONSEEK/deepseek-v4.1-flash-free",
+    "100MILLONSEEK/jev-1.13-free"
+   ]
+  },
+  "Ccode": {
+   "live": [],
+   "dead": [
+    "Ccode/deepseek-v4.1-flash-free",
+    "Ccode/glm-5.3-flash-free",
+    "Ccode/glm-5.3-free",
+    "Ccode/glm-5.4-free",
+    "Ccode/kimi-k3.1-pro-free",
+    "Ccode/qwen-3.8-max-free",
+    "Ccode/qwen-4-max-free"
+   ]
+  },
+  "af": {
+   "live": [],
+   "dead": [
+    "af/gemma3-270m:free"
+   ]
+  },
+  "apinex": {
+   "live": [],
+   "dead": [
+    "apinex/free/claude-opus-4.6",
+    "apinex/free/claude-sonnet-4.6",
+    "apinex/free/deepseek-v4-flash-0731",
+    "apinex/free/deepseek-v4-pro-0813",
+    "apinex/free/deepseek-v4.1-flash",
+    "apinex/free/drex-v2.0",
+    "apinex/free/gemini-3.1-pro",
+    "apinex/free/gemini-3.8-flash",
+    "apinex/free/glm-5.3",
+    "apinex/free/glm-5.3-flash",
+    "apinex/free/glm-5.3-flashx",
+    "apinex/free/gpt-6-luna",
+    "apinex/free/hy4",
+    "apinex/free/hy4-flash",
+    "apinex/free/kimi-k2.8",
+    "apinex/free/kimi-k3",
+    "apinex/free/mimo-v2.6-flash",
+    "apinex/free/mimo-v2.6-pro",
+    "apinex/free/minimax-m3",
+    "apinex/free/minimax-m3.1-flash",
+    "apinex/free/muse-spark-1.3",
+    "apinex/free/qwen-3.8-max"
+   ]
+  },
+  "cl": {
+   "live": [],
+   "dead": [
+    "cl/cline-free/nemotron-3.5-super-vl",
+    "cl/google/gemma-4-26b-a4b-it:free",
+    "cl/google/gemma-4-31b-it:free",
+    "cl/nvidia/nemotron-3.5-lightning-free",
+    "cl/openrouter/free",
+    "cl/scaledown/toolcall:free",
+    "cl/z-ai/glm-5.3:free",
+    "cl/~z-ai/glm-latest:free"
+   ]
+  },
+  "cmc": {
+   "live": [],
+   "dead": [
+    "cmc/recursive/flint-v1.1:free",
+    "cmc/reflection/beam-contributor:free",
+    "cmc/stealth/crux-alpha:free",
+    "cmc/stealth/glyph-cluster:free",
+    "cmc/subquadratic/subq-savant-1.4:free"
+   ]
+  },
+  "forty": {
+   "live": [],
+   "dead": [
+    "forty/deepseek/deepseek-v4.1-flash-1017:free"
+   ]
+  },
+  "gemma": {
+   "live": [],
+   "dead": [
+    "gemma/gemma-4-26b-a4b-it:free",
+    "gemma/gemma-4-31b-it:free",
+    "gemma/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "gemma/nemotron-3-ultra-550b-a55b:free",
+    "gemma/nemotron-3.5-content-safety:free",
+    "gemma/nemotron-3.5-lightning:free",
+    "gemma/nemotron-3.5-super-vl:free"
+   ]
+  },
+  "idk": {
+   "live": [],
+   "dead": [
+    "idk/deepseek/deepseek-v4-flash-free",
+    "idk/deepseek/deepseek-v4.1-flash-free",
+    "idk/gemma-4-26b-a4b-it:free",
+    "idk/gemma-4-31b-it:free",
+    "idk/hy3-free",
+    "idk/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "idk/nemotron-3-ultra-550b-a55b:free",
+    "idk/nemotron-3.5-content-safety:free",
+    "idk/nemotron-3.5-lightning:free",
+    "idk/nemotron-3.5-super-vl:free",
+    "idk/orcarouter/free",
+    "idk/tencent/hy3-free",
+    "idk/tencent/hy4-preview-free",
+    "idk/z-ai/glm-5.3-flash-free"
+   ]
+  },
+  "nous": {
+   "live": [],
+   "dead": [
+    "nous/meituan/longcat-2.0:free",
+    "nous/meituan/longcat-2.5-preview:free",
+    "nous/poolside/laguna-s-2.1:free",
+    "nous/poolside/laguna-xs-2.1:free",
+    "nous/reflection/beam-1.0-501b-a23b:free",
+    "nous/stepfun/step-3.7-flash:free",
+    "nous/stepfun/step-5-preview:free",
+    "nous/upstage/solar-mini4:free"
+   ]
+  },
+  "ocz": {
+   "live": [],
+   "dead": [
+    "ocz/deepseek-v4-flash-free",
+    "ocz/ling-3.0-flash-fin-free",
+    "ocz/mimo-v2.5-free",
+    "ocz/mimo-v2.6-flash-free",
+    "ocz/muse-spark-1.2-contributor-free",
+    "ocz/muse-spark-1.3-contributor-free",
+    "ocz/nemotron-3-ultra-free",
+    "ocz/nemotron-3.5-lightning-free"
+   ]
+  },
+  "openai-compatible-chat-23d450ca-4aa5-40ab-a74a-5d4710d4faae": {
+   "live": [],
+   "dead": [
+    "openai-compatible-chat-23d450ca-4aa5-40ab-a74a-5d4710d4faae/hy3-free"
+   ]
+  },
+  "openai-compatible-chat-3a571677-4f31-4129-9561-0e6a6a9ef79e": {
+   "live": [],
+   "dead": [
+    "openai-compatible-chat-3a571677-4f31-4129-9561-0e6a6a9ef79e/deepgram/flux-tts:free"
+   ]
+  },
+  "openai-compatible-chat-9de5c9e1-ba3f-43e1-be10-f1763dbab344": {
+   "live": [],
+   "dead": [
+    "openai-compatible-chat-9de5c9e1-ba3f-43e1-be10-f1763dbab344/free/deepseek-v4-pro-0813",
+    "openai-compatible-chat-9de5c9e1-ba3f-43e1-be10-f1763dbab344/free/deepseek-v4.1-flash",
+    "openai-compatible-chat-9de5c9e1-ba3f-43e1-be10-f1763dbab344/free/glm-5.3-flash",
+    "openai-compatible-chat-9de5c9e1-ba3f-43e1-be10-f1763dbab344/free/gpt-6-luna",
+    "openai-compatible-chat-9de5c9e1-ba3f-43e1-be10-f1763dbab344/free/mimo-v2.6-pro"
+   ]
+  },
+  "openai-compatible-chat-b020f825-a66a-48ba-9f00-de2bb397abe9": {
+   "live": [],
+   "dead": [
+    "openai-compatible-chat-b020f825-a66a-48ba-9f00-de2bb397abe9/nemotron-3-ultra-550b-a55b:free"
+   ]
+  },
+  "openai-compatible-chat-d0c88fd2-d99b-411d-ad53-40729411c8c1": {
+   "live": [],
+   "dead": [
+    "openai-compatible-chat-d0c88fd2-d99b-411d-ad53-40729411c8c1/deepseek-v4.1-flash-free",
+    "openai-compatible-chat-d0c88fd2-d99b-411d-ad53-40729411c8c1/glm-5.3-flash-free",
+    "openai-compatible-chat-d0c88fd2-d99b-411d-ad53-40729411c8c1/glm-5.3-free",
+    "openai-compatible-chat-d0c88fd2-d99b-411d-ad53-40729411c8c1/glm-5.4-free",
+    "openai-compatible-chat-d0c88fd2-d99b-411d-ad53-40729411c8c1/kimi-k3.1-pro-free",
+    "openai-compatible-chat-d0c88fd2-d99b-411d-ad53-40729411c8c1/qwen-3.8-max-free",
+    "openai-compatible-chat-d0c88fd2-d99b-411d-ad53-40729411c8c1/qwen-4-max-free"
+   ]
+  },
+  "openai-compatible-chat-e45da2fc-200c-4d2c-9ea8-f9eca9ce4476": {
+   "live": [],
+   "dead": [
+    "openai-compatible-chat-e45da2fc-200c-4d2c-9ea8-f9eca9ce4476/deepseek/deepseek-v4-flash-free",
+    "openai-compatible-chat-e45da2fc-200c-4d2c-9ea8-f9eca9ce4476/deepseek/deepseek-v4.1-flash-free",
+    "openai-compatible-chat-e45da2fc-200c-4d2c-9ea8-f9eca9ce4476/tencent/hy3-free",
+    "openai-compatible-chat-e45da2fc-200c-4d2c-9ea8-f9eca9ce4476/tencent/hy4-preview-free",
+    "openai-compatible-chat-e45da2fc-200c-4d2c-9ea8-f9eca9ce4476/z-ai/glm-5.3-flash-free"
+   ]
+  },
+  "puter": {
+   "live": [],
+   "dead": [
+    "puter/infron:deepseek/deepseek-v4.1-flash-1017:free",
+    "puter/infron:qwen/qwen3.8-27b:free",
+    "puter/infron:qwen/qwen4-35b-a3b-uncensored:free",
+    "puter/openrouter:google/gemma-4-26b-a4b-it:free",
+    "puter/openrouter:google/gemma-4-31b-it:free",
+    "puter/openrouter:liquid/lfm-3-1.7b:free",
+    "puter/openrouter:meta/muse-ember-1.1:free",
+    "puter/openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "puter/openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "puter/openrouter:nvidia/nemotron-3.5-lightning:free",
+    "puter/openrouter:nvidia/nemotron-3.5-super-vl:free",
+    "puter/openrouter:openrouter/free",
+    "puter/openrouter:recursive/flint-v1.1:free",
+    "puter/openrouter:scaledown/toolcall:free",
+    "puter/openrouter:z-ai/glm-5.3:free",
+    "puter/openrouter:~recursive/flint-latest:free",
+    "puter/openrouter:~z-ai/glm-latest:free"
+   ]
+  },
+  "zenmux": {
+   "live": [],
+   "dead": [
+    "zenmux/z-ai/glm-4.6v-flash-free",
+    "zenmux/z-ai/glm-4.7-flash-free"
+   ]
   }
  },
  "liveModels": [
+  "Numes/deepseek/deepseek-v4.1-flash:free",
+  "SANDBASE/deepseek/deepseek-v4.1-flash:free",
   "SANDBASE/moonshotai/kimi-k3.1-pro",
   "agnes/agnes-2.5-flash",
   "bzl/auto:free",
   "cbai/glm-5.2",
-  "deepseek-web/deepseek-v4-pro",
-  "gcli/grok-4.7",
-  "malibu/glm-5.3-flash-uncensored",
-  "oc/mimo-v2.6-flash-free",
-  "tokenharbor/deepseek-v4.1-flash:free",
-  "cf/@cf/qwen/qwen3.8-27b",
-  "cf/@cf/mistralai/mistral-small-3.1-24b-instruct",
   "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "cf/@cf/mistralai/mistral-small-3.1-24b-instruct",
   "cf/@cf/openai/gpt-oss-20b",
-  "gh/gpt-4o-2024-08-06",
-  "gh/gpt-4o",
+  "cf/@cf/qwen/qwen3.8-27b",
+  "cx/codex-auto-review",
+  "cx/gpt-6-luna[1m]",
+  "gcli/grok-4.7",
+  "gemini/gemini-3.1-flash-lite-preview",
+  "gemini/gemini-3.5-flash-lite",
   "gh/copilot-search-a",
   "gh/copilot-search-b",
-  "cx/gpt-6-luna[1m]",
-  "cx/codex-auto-review",
+  "gh/gpt-4o",
+  "gh/gpt-4o-2024-08-06",
+  "groq/openai/gpt-oss-120b",
+  "groq/qwen/qwen3.8-27b",
+  "kc/kilo-auto/free",
+  "kc/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "kc/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "kc/nvidia/nemotron-3.5-lightning:free",
+  "kc/openrouter/free",
+  "kgw/kilo-auto/free",
+  "kgw/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "kilo-gateway/kilo-auto/free",
   "kr/qwen3-coder-next",
-  "gemini/gemini-3.5-flash-lite",
-  "gemini/gemma-4-31b-it",
-  "gemini/gemini-3.1-flash-lite-preview",
+  "malibu/glm-5.3-flash-uncensored",
+  "mistral/codestral-latest",
   "oc/big-pickle",
   "oc/deepseek-v4.1-flash-free",
-  "openrouter/recursive/flint-v1.1:free",
-  "groq/qwen/qwen3.8-27b",
-  "groq/openai/gpt-oss-120b",
-  "mistral/codestral-latest",
-  "openrouter/nvidia/nemotron-3.5-lightning:free",
-  "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
-  "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-  "openrouter/google/gemma-4-26b-a4b-it:free",
-  "openrouter/openrouter/free",
-  "openrouter/nvidia/nemotron-3.5-super-vl:free",
-  "openrouter/~recursive/flint-latest:free",
-  "openrouter/liquid/lfm-3-1.7b:free",
-  "tokenharbor/mimo-v2.6-flash:free",
-  "orcarouter/tencent/hy4-preview-free",
-  "forty/deepseek/deepseek-v4.1-flash-1017:free",
-  "SANDBASE/deepseek/deepseek-v4.1-flash:free",
-  "oc/iceman-free",
-  "oc/nemotron-3.5-super-vl-free",
-  "oc/nemotron-3.5-lightning-free",
+  "oc/flint-v1.1-free",
   "oc/hy4-flash-free",
+  "oc/iceman-free",
+  "oc/mimo-v2.6-flash-free",
+  "oc/nemotron-3.5-lightning-free",
+  "oc/nemotron-3.5-super-vl-free",
   "oc/subq-savant-1.4-free",
-  "oc/flint-v1.1-free"
+  "openai-compatible-chat-8945492c-45d8-4f37-9e8a-504cdb4e7bec/deepseek/deepseek-v4.1-flash:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/claude-haiku-5-5:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/claude-haiku-5-5:free[1m]",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/free-auto",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemini-3-flash:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemini-3.5-flash-lite:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemini-3.6-flash:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-12b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-26b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gemma-4-31b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/glm-4.7-flash:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/glm-5.3-flash:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-5.4-mini:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-6-luna:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-6:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-oss-120b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-oss-20b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/gpt-oss-safeguard-20b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/granite-4.0-micro:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-homura-2b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-homura-9b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-nailong-2b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-nailong-9b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-translate-2b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-translate-35b-a3b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/index-translate-9b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s1-mini:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s1-pro:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s1:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s2-preview-35b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s2-preview-397b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/intern-s2:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/k2-horizon:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/l3-8b-stheno-v3.2:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/laguna-xs-2.1:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/mercury-3:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/mistral-small:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/mn-violet-lotus-12b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nemotron-3-ultra-550b-a55b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nemotron-3.5-lightning-30b-a3b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nemotron-3.5-super-vl:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/nemotron-sea-lion-v4.8-120b-a12b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/plamo-3.0-prime:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/plamo-3.1-prime:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/qwen-sea-lion-v4.5-27b-it:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/qwen2.5-coder-32b:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/riva-translate-4b-instruct-v2:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/sensenova-6.8-flash-lite:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/step-5-preview:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/swe-1-6-slow:free",
+  "openai-compatible-chat-bcd67828-73fa-471c-bccc-c973451beff9/typhoon-v2.5-30b-a3b-instruct:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/meta/muse-ember-1.1:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen-plus-2025-07-28:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3-coder-plus:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3-max:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3-omni-flash:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3-vl-plus:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.5-397b-a17b:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.5-flash:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.5-omni-flash:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.5-omni-plus:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.5-plus:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.6-27b:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.6-35b-a3b:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.6-max-preview:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.6-plus:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.7-flash:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.7-max:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.7-plus:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.8-max-preview:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.8-max:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/qwen/qwen3.8-omni-flash:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/recursive/flint-v1.1:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/reflection/beam-contributor:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/stealth/glyph-cluster:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/stealth/iceman:free",
+  "openai-compatible-chat-e8a954ca-56bd-4d17-9340-2a6e9dc8590a/subquadratic/subq-savant-1.4:free",
+  "openai-compatible-chat-f63edc80-030c-4558-9dff-105de0d707db/deepseek/deepseek-v4.1-flash:free",
+  "openrouter/liquid/lfm-3-1.7b:free",
+  "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "openrouter/nvidia/nemotron-3.5-lightning:free",
+  "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "openrouter/openrouter/free",
+  "openrouter/recursive/flint-v1.1:free",
+  "openrouter/~recursive/flint-latest:free",
+  "orcarouter/deepseek/deepseek-v4-flash-free",
+  "orcarouter/deepseek/deepseek-v4.1-flash-free",
+  "orcarouter/tencent/hy3-free",
+  "orcarouter/z-ai/glm-5.3-flash-free",
+  "tokenharbor/deepseek-v4.1-flash:free",
+  "tokenharbor/mimo-v2.6-flash:free",
+  "tokenrouter/deepseek/deepseek-v4.1-flash-1017-free",
+  "tokenrouter/deepseek/deepseek-v4.1-flash-1214-free",
+  "tokenrouter/z-ai/glm-5.3-flash-free"
  ]
 }
