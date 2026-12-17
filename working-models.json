@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T10:03:25.311Z",
+ "generatedAt": "2026-12-17T10:35:09.113Z",
  "providers": {
   "Numes": {
    "live": [
@@ -131,13 +131,12 @@
   },
   "tokenharbor": {
    "live": [
+    "tokenharbor/deepseek-v4-flash:free",
     "tokenharbor/deepseek-v4.1-flash:free",
+    "tokenharbor/mimo-v2.5:free",
     "tokenharbor/mimo-v2.6-flash:free"
    ],
-   "dead": [
-    "tokenharbor/claude-haiku-5.5:free",
-    "tokenharbor/qwen3.8-flash:free"
-   ]
+   "dead": []
   },
   "tokenrouter": {
    "live": [
@@ -409,6 +408,71 @@
    ],
    "dead": []
   },
+  "BG": {
+   "live": [
+    "BG/claude-opus-5.5",
+    "BG/gemini-4-neon"
+   ],
+   "dead": []
+  },
+  "xkiro": {
+   "live": [
+    "xkiro/qwen/qwen-plus-2025-07-28:free",
+    "xkiro/qwen/qwen3-coder-plus:free",
+    "xkiro/qwen/qwen3-max:free",
+    "xkiro/qwen/qwen3-omni-flash:free",
+    "xkiro/qwen/qwen3-vl-plus:free",
+    "xkiro/qwen/qwen3.5-397b-a17b:free",
+    "xkiro/qwen/qwen3.5-flash:free",
+    "xkiro/qwen/qwen3.5-omni-flash:free",
+    "xkiro/qwen/qwen3.5-omni-plus:free",
+    "xkiro/qwen/qwen3.5-plus:free",
+    "xkiro/qwen/qwen3.6-27b:free",
+    "xkiro/qwen/qwen3.6-35b-a3b:free",
+    "xkiro/qwen/qwen3.6-max-preview:free",
+    "xkiro/qwen/qwen3.6-plus:free",
+    "xkiro/qwen/qwen3.7-flash:free",
+    "xkiro/qwen/qwen3.7-max:free",
+    "xkiro/qwen/qwen3.7-plus:free",
+    "xkiro/qwen/qwen3.8-max-preview:free",
+    "xkiro/qwen/qwen3.8-max:free",
+    "xkiro/qwen/qwen3.8-omni-flash:free",
+    "xkiro/recursive/flint-v1.1:free",
+    "xkiro/reflection/beam-contributor:free",
+    "xkiro/stealth/glyph-cluster:free",
+    "xkiro/stealth/iceman:free",
+    "xkiro/subquadratic/subq-savant-1.4:free"
+   ],
+   "dead": []
+  },
+  "Comet": {
+   "live": [
+    "Comet/claude-fable-5",
+    "Comet/claude-fable-5-1",
+    "Comet/claude-fable-5-2",
+    "Comet/claude-haiku-4-5",
+    "Comet/claude-haiku-5-5",
+    "Comet/claude-opus-4-6",
+    "Comet/claude-opus-4-6-thinking",
+    "Comet/claude-opus-4-7",
+    "Comet/claude-opus-4-7-thinking",
+    "Comet/claude-opus-4-8",
+    "Comet/claude-opus-4-8-thinking",
+    "Comet/claude-opus-5",
+    "Comet/claude-opus-5-5",
+    "Comet/claude-sonnet-4-6",
+    "Comet/claude-sonnet-5-5",
+    "Comet/cometapi-opus-4-5-20251101",
+    "Comet/cometapi-opus-4-5-20251101-thinking",
+    "Comet/cometapi-opus-4-7",
+    "Comet/cometapi-opus-4-7-thinking",
+    "Comet/cometapi-opus-4-8",
+    "Comet/cometapi-sonnet-4-5",
+    "Comet/cometapi-sonnet-4-5-20250929",
+    "Comet/cometapi-sonnet-4-5-20250929-thinking"
+   ],
+   "dead": []
+  },
   "100MILLONSEEK": {
    "live": [],
    "dead": [
@@ -628,6 +692,31 @@
   }
  },
  "liveModels": [
+  "BG/claude-opus-5.5",
+  "BG/gemini-4-neon",
+  "Comet/claude-fable-5",
+  "Comet/claude-fable-5-1",
+  "Comet/claude-fable-5-2",
+  "Comet/claude-haiku-4-5",
+  "Comet/claude-haiku-5-5",
+  "Comet/claude-opus-4-6",
+  "Comet/claude-opus-4-6-thinking",
+  "Comet/claude-opus-4-7",
+  "Comet/claude-opus-4-7-thinking",
+  "Comet/claude-opus-4-8",
+  "Comet/claude-opus-4-8-thinking",
+  "Comet/claude-opus-5",
+  "Comet/claude-opus-5-5",
+  "Comet/claude-sonnet-4-6",
+  "Comet/claude-sonnet-5-5",
+  "Comet/cometapi-opus-4-5-20251101",
+  "Comet/cometapi-opus-4-5-20251101-thinking",
+  "Comet/cometapi-opus-4-7",
+  "Comet/cometapi-opus-4-7-thinking",
+  "Comet/cometapi-opus-4-8",
+  "Comet/cometapi-sonnet-4-5",
+  "Comet/cometapi-sonnet-4-5-20250929",
+  "Comet/cometapi-sonnet-4-5-20250929-thinking",
   "Numes/deepseek/deepseek-v4.1-flash:free",
   "SANDBASE/deepseek/deepseek-v4.1-flash:free",
   "SANDBASE/moonshotai/kimi-k3.1-pro",
@@ -760,10 +849,37 @@
   "orcarouter/deepseek/deepseek-v4.1-flash-free",
   "orcarouter/tencent/hy3-free",
   "orcarouter/z-ai/glm-5.3-flash-free",
+  "tokenharbor/deepseek-v4-flash:free",
   "tokenharbor/deepseek-v4.1-flash:free",
+  "tokenharbor/mimo-v2.5:free",
   "tokenharbor/mimo-v2.6-flash:free",
   "tokenrouter/deepseek/deepseek-v4.1-flash-1017-free",
   "tokenrouter/deepseek/deepseek-v4.1-flash-1214-free",
-  "tokenrouter/z-ai/glm-5.3-flash-free"
+  "tokenrouter/z-ai/glm-5.3-flash-free",
+  "xkiro/qwen/qwen-plus-2025-07-28:free",
+  "xkiro/qwen/qwen3-coder-plus:free",
+  "xkiro/qwen/qwen3-max:free",
+  "xkiro/qwen/qwen3-omni-flash:free",
+  "xkiro/qwen/qwen3-vl-plus:free",
+  "xkiro/qwen/qwen3.5-397b-a17b:free",
+  "xkiro/qwen/qwen3.5-flash:free",
+  "xkiro/qwen/qwen3.5-omni-flash:free",
+  "xkiro/qwen/qwen3.5-omni-plus:free",
+  "xkiro/qwen/qwen3.5-plus:free",
+  "xkiro/qwen/qwen3.6-27b:free",
+  "xkiro/qwen/qwen3.6-35b-a3b:free",
+  "xkiro/qwen/qwen3.6-max-preview:free",
+  "xkiro/qwen/qwen3.6-plus:free",
+  "xkiro/qwen/qwen3.7-flash:free",
+  "xkiro/qwen/qwen3.7-max:free",
+  "xkiro/qwen/qwen3.7-plus:free",
+  "xkiro/qwen/qwen3.8-max-preview:free",
+  "xkiro/qwen/qwen3.8-max:free",
+  "xkiro/qwen/qwen3.8-omni-flash:free",
+  "xkiro/recursive/flint-v1.1:free",
+  "xkiro/reflection/beam-contributor:free",
+  "xkiro/stealth/glyph-cluster:free",
+  "xkiro/stealth/iceman:free",
+  "xkiro/subquadratic/subq-savant-1.4:free"
  ]
 }
